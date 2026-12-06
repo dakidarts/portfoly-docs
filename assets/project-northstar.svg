@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#0E1A22"/>
+  <rect x="24" y="24" width="1152" height="702" fill="none" stroke="#2A3F4B"/>
+  <text x="56" y="64" fill="#8FA3AD" font-family="'IBM Plex Mono','Courier New',monospace" font-size="13" letter-spacing="2">CASE STUDY / ANALYTICS</text>
+  <text x="1144" y="64" fill="#8FA3AD" font-family="'IBM Plex Mono','Courier New',monospace" font-size="13" letter-spacing="2" text-anchor="end">01</text>
+  
+      <text x="56" y="204" fill="#EEF5F2" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="108" font-weight="600" letter-spacing="-5">Northstar</text>
+      <text x="56" y="306" fill="#2DD4A3" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="96" font-weight="600" letter-spacing="-4">Analytics.</text>
+      <text x="56" y="362" fill="#8FA3AD" font-family="'IBM Plex Mono','Courier New',monospace" font-size="13" letter-spacing="1.5">DECISION COCKPIT / 42 SCREENS TO ONE</text>
+      <g>
+        <rect x="56" y="414" width="620" height="240" fill="#142530" stroke="#2A3F4B"/>
+        <text x="84" y="452" fill="#8FA3AD" font-family="'IBM Plex Mono','Courier New',monospace" font-size="12">NEXT BEST ACTION</text>
+        <rect x="84" y="478" width="392" height="18" fill="#EEF5F2"/>
+        <rect x="84" y="508" width="330" height="10" fill="#2A3F4B"/>
+        <rect x="84" y="530" width="286" height="10" fill="#2A3F4B"/>
+        <rect x="84" y="574" width="146" height="36" fill="#2DD4A3"/>
+        <text x="100" y="598" fill="#0E1A22" font-family="'IBM Plex Mono','Courier New',monospace" font-size="11">OPEN QUEUE</text>
+      </g>
+      <g>
+        <rect x="704" y="132" width="440" height="308" fill="#142530" stroke="#2A3F4B"/>
+        <text x="732" y="170" fill="#8FA3AD" font-family="'IBM Plex Mono','Courier New',monospace" font-size="12">WEEKLY SIGNAL</text>
+        <polyline points="732,360 790,318 848,334 906,274 964,292 1022,226 1116,246" fill="none" stroke="#2DD4A3" stroke-width="4"/>
+        <rect x="732" y="386" width="48" height="22" fill="#2DD4A3"/>
+        <rect x="792" y="386" width="200" height="22" fill="#2A3F4B"/>
+        <rect x="704" y="468" width="440" height="186" fill="#1A2E3A" stroke="#2A3F4B"/>
+        <text x="732" y="504" fill="#8FA3AD" font-family="'IBM Plex Mono','Courier New',monospace" font-size="12">DECISION SPEED</text>
+        <text x="732" y="574" fill="#EEF5F2" font-family="'Space Grotesk','Helvetica Neue',Arial,sans-serif" font-size="64" font-weight="600" letter-spacing="-2">+18%</text>
+        <text x="732" y="608" fill="#8FA3AD" font-family="'IBM Plex Mono','Courier New',monospace" font-size="11">SINCE REBUILD / 2025</text>
+      </g>
+    
+</svg>

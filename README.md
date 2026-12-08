@@ -39,6 +39,6 @@ Then commit inside this directory and push.
 - `features.html`, `overview.html`, `installation.html`, `configuration.html`
 - `content-studio.html`, `email-studio.html`, `newsletter.html`, `commerce.html`
 - `operations.html`, `deployment.html`, `licensing.html`, `distribution.html`, `testing.html`, `reference.html`
-- `assets/` — CSS, JS, logos and preview art
+- `assets/` — CSS, JS, logos, live preview and generated screenshots
 - `search-index.json` — client-side search
 - `sitemap.xml`, `robots.txt`, `_headers`, `404.html`

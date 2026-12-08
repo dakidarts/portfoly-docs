@@ -93,7 +93,20 @@
   $$('[data-search-close]').forEach(function (btn) { btn.addEventListener('click', closeSearch); });
   if (searchInput) searchInput.addEventListener('input', function () { renderSearch(searchInput.value); });
   document.addEventListener('keydown', function (e) { if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); openSearch(); } });
-  document.addEventListener('keydown', function (e) { if (e.key !== 'Escape') return; closeSearch(); setNav(false); closeLightbox(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Tab') {
+      var container = (searchModal && !searchModal.hidden) ? searchModal : ((lightbox && !lightbox.hidden) ? lightbox : null);
+      if (container) {
+        var focusable = Array.from(container.querySelectorAll('a[href], button:not([disabled]), input, [tabindex]:not([tabindex="-1"])')).filter(function (el) { return el.offsetParent !== null; });
+        if (focusable.length) {
+          var first = focusable[0], last = focusable[focusable.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
+      }
+    }
+    if (e.key !== 'Escape') return; closeSearch(); setNav(false); closeLightbox();
+  });
 
   var lightbox = $('#shotLightbox');
   var lightboxImage = lightbox ? $('img', lightbox) : null;

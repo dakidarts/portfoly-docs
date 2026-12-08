@@ -19,8 +19,8 @@ Use a static host (Cloudflare Pages or equivalent):
 - Output directory: repository root
 - Custom domain: `portfoly.dakidarts.com`
 
-Every push to `main` deploys. The site uses relative links and works from
-`file://` or any static host.
+Every push to `main` deploys. The site uses relative links. Pages render from
+`file://`, but the client-side search index needs HTTP.
 
 ## Regenerate
 
